@@ -21,6 +21,7 @@ pub fn order_total(lines: &[(i64, i64)], discount_percent: i64) -> i64 {
 
 /// Shipping is free from the threshold.
 pub fn shipping(total: i64) -> i64 {
+    let free_from = 50000;
     if total >= FREE_SHIPPING_FROM {
         0
     } else {
