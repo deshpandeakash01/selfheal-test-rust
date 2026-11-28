@@ -2,7 +2,7 @@ use selfheal_test::orders;
 
 #[test]
 fn line_total_multiplies() {
-    assert_eq!(orders::line_total(2500, 4), 10400);
+    assert_eq!(orders::line_total(2500, 4), 10000);
     assert_eq!(orders::line_total(1999, 0), 0);
 }
 
