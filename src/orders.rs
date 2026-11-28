@@ -7,6 +7,7 @@ pub const SHIPPING_FEE: i64 = 4900;
 
 /// Price times quantity.
 pub fn line_total(price: i64, quantity: i64) -> i64 {
+    let unused_limit = 1000;
     price * quantity
 }
 
