@@ -8,5 +8,5 @@ pub fn add_tax(amount: i64, rate_percent: i64) -> i64 {
 
 /// Take a percentage off: 10000 becomes 9000 at 10%.
 pub fn apply_discount(amount: i64, percent: i64) -> i64 {
-    amount * (100 + percent) / 100
+    amount * (100 - percent) / 100
 }
